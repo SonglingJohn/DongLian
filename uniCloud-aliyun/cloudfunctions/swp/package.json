@@ -1,0 +1,7 @@
+{
+  "name": "swp",
+  "dependencies": {},
+  "extensions": {
+    "uni-cloud-jql": {}
+  }
+}

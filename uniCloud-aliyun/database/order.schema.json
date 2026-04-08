@@ -1,0 +1,80 @@
+{
+  "bsonType": "object",
+  "required": [
+    "activity_id",
+    "activity_title",
+    "order_amount",
+    "order_status"
+  ],
+  "permission": {
+    "read": "doc.user_id == auth.uid",
+    "create": "auth.uid != null",
+    "update": "doc.user_id == auth.uid",
+    "delete": "doc.user_id == auth.uid"
+  },
+  "properties": {
+    "_id": {
+      "description": "系统自动生成订单 ID"
+    },
+    "user_id": {
+      "bsonType": "string",
+      "description": "订单发起用户 ID，参考 uni-id-users 表",
+      "foreignKey": "uni-id-users._id",
+      "defaultValue": {
+        "$env": "uid"
+      }
+    },
+    "activity_id": {
+      "bsonType": "string",
+      "title": "活动 ID",
+      "description": "引用的活动 ID",
+      "foreignKey": "activity._id"
+    },
+    "activity_title": {
+      "bsonType": "string",
+      "title": "活动名称",
+      "description": "活动的标题名称"
+    },
+    "max_participants": {
+      "bsonType": "int",
+      "title": "活动总人数",
+      "description": "该活动的最大参与人数",
+      "permission": {
+        "write": false
+      }
+    },
+    "current_participants": {
+      "bsonType": "int",
+      "title": "当前参与人数",
+      "description": "已参与的用户数量",
+      "permission": {
+        "write": false
+      }
+    },
+    "order_amount": {
+      "bsonType": "number",
+      "title": "订单金额",
+      "description": "该拼场订单的总金额"
+    },
+    "order_status": {
+      "bsonType": "string",
+      "title": "订单状态",
+      "description": "订单的当前状态",
+      "enum": [
+        "待支付",
+        "拼成",
+        "关闭",
+        "退款中"
+      ]
+    },
+    "create_time": {
+      "bsonType": "timestamp",
+      "title": "创建时间",
+      "description": "订单创建时间",
+      "defaultValue": {
+        "$env": "now"
+      }
+    }
+  },
+  "version": "0.0.1"
+}

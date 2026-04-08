@@ -1,0 +1,63 @@
+{
+	"bsonType": "object",
+	"required": [
+	"imgUrl",
+	"B_name"
+	
+	
+	],
+	"permission": {
+		"read": true,
+		"create": true,
+		"update": true,
+		"delete": true
+	},
+	"properties": {
+		"_id": {
+			"description": "商家id"
+		},
+		"imgUrl": {
+			"bsonType": "string",
+			"description": "商家头像",
+			"title": "商家头衔",
+			"trim": "both"
+		},
+		"B_name": {
+			"bsonType": "string",
+			"description": "商家名称",
+			"title": "名称",
+			"trim": "both"
+		},
+		"address": {
+			"bsonType": "string",
+			"description": "商家地址",
+			"title": "关键字",
+			"trim": "both"
+		},
+		"phonenumber": {
+			"bsonType": "string",
+			"description": "手机号",
+			"title": "详细描述",
+			"trim": "both"
+		},
+		"comment": {
+			"bsonType": "string",
+			"description": "商家评论",
+			"title": "商家评论"
+			
+		},
+		"Latitude":{
+			"bsonType": "double",
+			"description": "经度"
+			
+		},
+		"Longitude":{
+			"bsonType": "double",
+			"description": "经度"
+			
+		}
+		
+		
+	},
+	"version": "0.0.1"
+}

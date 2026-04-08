@@ -1,0 +1,401 @@
+{
+		"easycom": {
+			"^u-(.*)": "uview-ui/components/u-$1/u-$1.vue"
+		},
+	"pages": [ //pages数组中第一项表示应用启动页，参考：https://uniapp.dcloud.io/collocation/pages
+		{
+		    "path": "uni_modules/uni-id-pages/pages/login/login-withpwd",
+		    "style": {
+		        "navigationBarTitleText": "登录"
+		    }
+		},
+		{
+			"path" : "pages/home/home",
+			"style" : 
+			{
+				"navigationBarTitleText" : "首页"
+			}
+		},
+		{
+			"path" : "pages/fj/fj",
+			"style" : 
+			{
+				"navigationBarTitleText" : "附近"
+			}
+		},
+		{
+			"path" : "pages/xx/xx",
+			"style" : 
+			{
+				"navigationBarTitleText" : "消息"
+			}
+		},
+		{
+			"path" : "pages/all/all",
+			"style" : 
+			{
+				"navigationBarTitleText" : "服务"
+			}
+		}
+	
+	,{
+    "path": "uni_modules/uni-id-pages/pages/register/register",
+    "style": {
+        "navigationBarTitleText": "注册"
+    }
+}
+
+,{
+    "path": "uni_modules/uni-id-pages/pages/login/login-withpwd",
+    "style": {
+        "navigationBarTitleText": "账号密码登录"
+    }
+}
+,{
+    "path": "uni_modules/uni-id-pages/pages/login/login-smscode",
+    "style": {
+        "navigationBarTitleText": "手机验证码登录"
+    }
+}
+,{
+    "path": "uni_modules/uni-id-pages/pages/userinfo/userinfo",
+    "style": {
+        "navigationBarTitleText": "个人资料"
+    }
+}
+,{
+    "path": "uni_modules/uni-id-pages/pages/userinfo/bind-mobile/bind-mobile",
+    "style": {
+        "navigationBarTitleText": "绑定手机号码"
+    }
+}
+,{
+    "path": "uni_modules/uni-id-pages/pages/userinfo/cropImage/cropImage",
+    "style": {
+        "navigationBarTitleText": ""
+    }
+}
+,{
+    "path": "uni_modules/uni-id-pages/pages/register/register-by-email",
+    "style": {
+        "navigationBarTitleText": "邮箱验证码注册"
+    }
+}
+,{
+    "path": "uni_modules/uni-id-pages/pages/retrieve/retrieve",
+    "style": {
+        "navigationBarTitleText": "重置密码"
+    }
+}
+,{
+    "path": "uni_modules/uni-id-pages/pages/retrieve/retrieve-by-email",
+    "style": {
+        "navigationBarTitleText": "通过邮箱重置密码"
+    }
+}
+,{
+    "path": "uni_modules/uni-id-pages/pages/common/webview/webview",
+    "style": {
+        "enablePullDownRefresh": false,
+        "navigationBarTitleText": ""
+    }
+}
+,{
+    "path": "uni_modules/uni-id-pages/pages/userinfo/change_pwd/change_pwd",
+    "style": {
+        "enablePullDownRefresh": false,
+        "navigationBarTitleText": "修改密码"
+    }
+}
+,{
+    "path": "uni_modules/uni-id-pages/pages/register/register-admin",
+    "style": {
+        "enablePullDownRefresh": false,
+        "navigationBarTitleText": "注册管理员账号"
+    }
+}
+,{
+    "path": "uni_modules/uni-id-pages/pages/userinfo/set-pwd/set-pwd",
+    "style": {
+        "enablePullDownRefresh": false,
+        "navigationBarTitleText": "设置密码"
+    }
+}
+,{
+    "path": "uni_modules/uni-id-pages/pages/userinfo/deactivate/deactivate",
+    "style": {
+        "navigationBarTitleText": "注销账号"
+    }
+}
+,{
+    "path": "uni_modules/uni-id-pages/pages/userinfo/realname-verify/realname-verify",
+    "style": {
+        "enablePullDownRefresh": false,
+        "navigationBarTitleText": "实名认证"
+    }
+},
+{
+	"path" : "pages/home/AIchat/ai",
+	"style" : 
+	{
+		"navigationBarTitleText" : "星火AI"
+	}
+},
+{
+	"path" : "pages/home/search/search",
+	"style" : 
+	{
+	}
+}
+
+],
+	"subPackages": [{
+			"root": "pagesA",
+			"pages": [{
+					"path": "actList/actList",
+					"style": {
+						"navigationBarTitleText": "拼场活动",
+						"enablePullDownRefresh": false
+					}
+				},
+				{
+					"path": "search/search",
+					"style": {
+						"navigationBarTitleText": "搜索",
+						"enablePullDownRefresh": false
+					}
+				},
+				{
+					"path" : "chating/chating",
+					"style" : 
+					{
+						"navigationBarTitleText" : "",
+						"enablePullDownRefresh" : false
+					}
+				},
+				{
+					"path" : "ruzhu/ruzhu",
+					"style" : 
+					{
+						"navigationBarTitleText" : "商家入驻",
+						"enablePullDownRefresh" : false
+					}
+				},
+				{
+					"path" : "finish",
+					"style" : 
+					{
+						"navigationBarTitleText" : "",
+						"enablePullDownRefresh" : false
+					}
+				}
+
+			]
+		},
+		{
+			"root": "pagesB",
+			"pages": [
+
+				{
+					"path": "add/add",
+					"style": {
+						"navigationBarTitleText": "发布动态",
+						"enablePullDownRefresh": false
+					}
+
+				},
+				{
+					"path": "spark/spark",
+					"style": {
+						"navigationBarTitleText": "智能机器人",
+						"enablePullDownRefresh": false
+					}
+
+				},
+				{
+					"path" : "TEST/TEST",
+					"style" : 
+					{
+						"navigationBarTitleText" : "测试",
+						"enablePullDownRefresh" : false
+					}
+				},
+				{
+					"path" : "oder/oder",
+					"style" : 
+					{
+						"navigationBarTitleText" : "拼场订单",
+						"enablePullDownRefresh" : false
+					}
+				},
+				{
+					"path" : "sug/sug",
+					"style" : 
+					{
+						"navigationBarTitleText" : "意见反馈"
+					}
+				}
+			]
+		},
+		{
+			"root": "pagesC",
+			"pages": [{
+					"path": "act/act",
+					"style": {
+						"navigationBarTitleText": "",
+						"enablePullDownRefresh": false
+					}
+				},
+				{
+					"path": "actDel/actDel",
+					"style": {
+						"navigationBarTitleText": "",
+						"enablePullDownRefresh": false,
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "addAct/addAct",
+					"style": {
+						"navigationBarTitleText": "发布活动",
+						"enablePullDownRefresh": false
+					}
+				},
+				{
+					"path" : "actDel/teamInfo",
+					"style" : 
+					{
+						"navigationBarTitleText" : "组队信息",
+						"enablePullDownRefresh" : false
+					}
+				},
+				{
+					"path" : "map/map",
+					"style" : 
+					{
+						"navigationBarTitleText" : "选择位置"
+					}
+				},
+				{
+					"path" : "yaoqing/yaoqing",
+					"style" : 
+					{
+						"navigationBarTitleText" : "邀请加入"
+					}
+				}
+
+			]
+		},
+		{
+			"root": "pagesD",
+			"pages": [{
+					"path": "mine/mine",
+					"style": {
+						"navigationBarTitleText": "个人中心",
+						"enablePullDownRefresh": false
+					}
+				},
+				{
+					"path" : "baoGuang/baoGuang",
+					"style" : 
+					{
+						"navigationBarTitleText" : "我的曝光值",
+						"enablePullDownRefresh" : false
+					}
+				},
+				{
+					"path" : "mineInfo/mineInfo",
+					"style" : 
+					{
+						"navigationBarTitleText" : "个人信息",
+						"enablePullDownRefresh" : false
+					}
+				},
+				
+				{
+					"path" : "test/test",
+					"style" : 
+					{
+						"navigationBarTitleText" : "会员考试",
+						"enablePullDownRefresh" : false,
+						"navigationStyle": "custom"
+						
+					}
+				},
+				{
+					"path" : "pipei/pipei",
+					"style" : 
+					{
+						"navigationBarTitleText" : "用户匹配",
+						"enablePullDownRefresh" : false,
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path" : "result/result",
+					"style" : 
+					{
+						"navigationBarTitleText" : "结果",
+						"enablePullDownRefresh" : false,
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path" : "setting/setting",
+					"style" : 
+					{
+						"navigationBarTitleText" : "设置",
+						"enablePullDownRefresh" : false
+					}
+				}
+
+			]
+		}
+		],
+
+	"globalStyle": {
+		"navigationBarTextStyle": "black",
+		"navigationBarTitleText": "uni-app",
+		"navigationBarBackgroundColor": "#F8F8F8",
+		"backgroundColor": "#F8F8F8"
+	},
+	"tabBar": {
+		"borderStyle": "black", //边框颜色
+		"backgroundColor": "#F7F7F7", //背景颜色
+		"color": "#000000", //默认颜色
+		"selectedColor": "#1296db", //选中的颜色
+		"list": [{
+				"iconPath": "/static/tabbar/home (1).png",
+				"selectedIconPath": "/static/tabbar/home (2).png",
+				"text": "首页",
+				"pagePath": "pages/home/home"
+			},
+			{
+				"iconPath": "/static/tabbar/fj (1).png",
+				"selectedIconPath": "/static/tabbar/fj (2).png",
+				"text": "附近",
+				"pagePath": "pages/fj/fj"
+			},
+			
+			{
+				"iconPath": "/static/tabbar/fw (2).png",
+				"selectedIconPath": "/static/tabbar/fw (1).png",
+				"text": "服务",
+				"pagePath": "pages/all/all"
+			},
+			{
+				"iconPath": "/static/tabbar/xx (1).png",
+				"selectedIconPath": "/static/tabbar/xx (2).png",
+				"text": "消息",
+				"pagePath": "pages/xx/xx"
+			}
+			,{
+				"iconPath": "/static/tabbar/fw (4).png",
+				"selectedIconPath": "/static/tabbar/fw (3).png",
+				"text": "我的",
+				"pagePath": "uni_modules/uni-id-pages/pages/userinfo/userinfo"
+			}
+		]
+	},
+	"uniIdRouter": {}
+}

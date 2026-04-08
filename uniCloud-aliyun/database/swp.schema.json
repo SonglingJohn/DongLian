@@ -1,0 +1,40 @@
+{
+  "bsonType": "object",
+  "required": ["title", "imageUrl", "sortOrder"],
+  "permission": {
+    "read": true,
+    "create": "auth",
+    "update": "auth",
+    "delete": "auth"
+  },
+  "properties": {
+    "_id": {
+      "bsonType": "string",
+      "description": "ID，系统自动生成"
+    },
+    "title": {
+      "bsonType": "string",
+      "description": "轮播图标题"
+    },
+    "imageUrl": {
+      "bsonType": "string",
+      "description": "轮播图图片URL"
+    },
+    "index": {
+      "bsonType": "int",
+      "description": "轮播图排序序号，数值越小越靠前"
+    },
+    "status": {
+      "bsonType": "bool",
+      "description": "轮播图状态，true显示，false隐藏",
+      "defaultValue": true
+    },
+    "createDate": {
+      "bsonType": "date",
+      "description": "创建时间",
+      "defaultValue": {
+        "$env": "now"
+      }
+    }
+  }
+}

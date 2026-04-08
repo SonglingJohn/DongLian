@@ -1,0 +1,56 @@
+{
+  "bsonType": "object",
+  "required": [
+    "user_id",
+    "create_time",
+    "reply_status"
+  ],
+  "permission": {
+    "read": "doc.user_id == auth.uid || auth.role == 'admin'",
+    "create": "auth.uid != null",
+    "update": "auth.role == 'admin'",
+    "delete": "auth.role == 'admin'"
+  },
+  "properties": {
+    "_id": {
+      "description": "系统自动生成的反馈 ID"
+    },
+    "user_id": {
+      "bsonType": "string",
+      "description": "提交反馈的用户 ID，参考 uni-id-users 表",
+      "foreignKey": "uni-id-users._id",
+      "defaultValue": {
+        "$env": "uid"
+      }
+    },
+	"content": {
+	  "bsonType": "string",
+	  "description": "内容",
+	},
+    "create_time": {
+      "bsonType": "timestamp",
+      "title": "反馈时间",
+      "description": "用户提交反馈的时间",
+      "defaultValue": {
+        "$env": "now"
+      }
+    },
+	
+ 
+    "images": {
+      "bsonType": "array",
+      "title": "图片链接",
+      "description": "用户上传的截图或照片",
+      "items": {
+        "bsonType": "string"
+      },
+      "defaultValue": []
+    },
+    "contact_info": {
+      "bsonType": "string",
+      "title": "联系方式",
+      "description": "电话、邮箱、微信等"
+    }
+  },
+  "version": "0.0.1"
+}

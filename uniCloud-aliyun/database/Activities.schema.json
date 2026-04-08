@@ -1,0 +1,134 @@
+{
+	"bsonType": "object",
+	"required": [
+		"user_id",
+		"actName",
+		"info"
+	],
+	"permission": {
+		"read": true,
+		"create":true,
+		"update":true,
+		"delete":true
+	},
+	"properties": {
+		"_id": {
+			"description": "存储文档 ID（用户 ID），系统自动生成"
+		},
+		"user_id": {
+			"bsonType": "string",
+			"description": "队长",
+			"foreignKey": "uni-id-users._id",
+			"defaultValue": {
+				"$env": "uid"
+			}
+		},
+		"category": {
+			"bsonType": "string",
+			"title": "分类",
+			"description": "分类 id，参考`uni-news-categories`表"
+		},
+		"shop_id": {
+			"bsonType": "string",
+			"title": "店铺id",
+			"description": " id，参考``表",
+			"defaultValue":"6826ce66bd02209f5bd8606c"
+			
+		},
+		"actName": {
+			"bsonType": "string",
+			"title": "标题",
+			"description": "标题",
+			"label": "标题"
+		},
+
+
+		"need_count": {
+			"bsonType": "int",
+			"title": "最大人数",
+			"description": "最大人数"
+		
+		},
+
+		"has_count": {
+			"bsonType": "int",
+			"description": "实际人数"
+			
+		},
+		
+		"info": {
+			"bsonType": "string",
+			"title": "文章内容",
+			"description": "文章内容",
+			"label": "文章内容",
+			"trim": "right"
+		},
+		"imgList":{
+			"bsonType": "array"
+		},
+		"teamList":{
+			"bsonType": "array"
+		},
+		"latitude":{
+			"bsonType": "double"
+		},
+		"longitude":{
+			"bsonType": "double"
+		},
+		"address":{
+			"bsonType": "string"
+		},
+		"map":{
+			"bsonType": "string"
+		},
+		
+		"is_sticky": {
+			"bsonType": "bool",
+			"title": "是否置顶",
+			"description": "是否置顶"
+			
+		},
+
+
+		"comment_count": {
+			"bsonType": "int",
+			"description": "评论数量"
+			
+		},
+		"last_comment_user_id": {
+			"bsonType": "string",
+			"description": "最后回复用户 id，参考`uni-id-users` 表",
+			"foreignKey": "uni-id-users._id"
+		},
+		"publish_date": {
+			"bsonType": "timestamp",
+			"title": "发表时间",
+			"description": "发表时间",
+			"defaultValue": {
+				"$env": "now"
+			}
+		},
+		"publish_ip": {
+			"bsonType": "string",
+			"title": "发布文章时IP地址",
+			"description": "发表时 IP 地址",
+			"forceDefaultValue": {
+				"$env": "clientIP"
+			}
+		},
+		"last_modify_date": {
+			"bsonType": "timestamp",
+			"title": "最后修改时间",
+			"description": "最后修改时间",
+			"defaultValue": {
+				"$env": "now"
+			}
+		},
+		"mode": {
+			"bsonType": "number",
+			"title": "排版显示模式",
+			"description": "排版显示模式,如左图右文、上图下文等"
+		}
+	},
+	"version": "0.0.1"
+}

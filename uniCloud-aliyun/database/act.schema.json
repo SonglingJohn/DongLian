@@ -1,0 +1,35 @@
+{
+  "bsonType": "object",
+  "required": ["names", "name", "imgUrl"],
+  "permission": {
+    "read": true,
+    "create":true,
+    "update":true,
+    "delete":true
+  },
+  "properties": {
+    "_id": {
+      "bsonType": "string",
+      "description": "ID，系统自动生成"
+    },
+    "names": {
+      "bsonType": "string",
+      "description": "分类名称"
+    },
+    "name": {
+      "bsonType": "string",
+      "description": "食品名称"
+    },
+    "imgUrl": {
+      "bsonType": "string",
+      "description": "图片URL或图标名称"
+    },
+    "create_date": {
+      "bsonType": "date",
+      "description": "创建时间",
+      "defaultValue": {
+        "$env": "now"
+      }
+    }
+  }
+}
